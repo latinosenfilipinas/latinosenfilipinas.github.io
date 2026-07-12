@@ -36,7 +36,7 @@ jobs:
       - name: Build static site
         run: npm run build
         env:
-          NEXT_PUBLIC_SITE_URL: https://latinosenfilipinas.github.io
+          NEXT_PUBLIC_SITE_URL: https://tangoridesph.github.io
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
